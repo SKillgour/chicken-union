@@ -1,0 +1,17 @@
+:root {
+  --color-primary: #0d0d0d;
+  --color-accent: #e8b84b;
+  --color-accent-hover: #d4a032;
+  --color-bg: #f7f5f0;
+  --color-surface: #edeae3;
+  --color-dark-surface: #1a1a14;
+  --color-text: #0d0d0d;
+  --color-text-muted: #666655;
+  --color-text-on-dark: #f5f0e0;
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --radius: 2px;
+  --radius-lg: 4px;
+  --transition: 0.2s ease;
+  --container: 1200px;
+}
